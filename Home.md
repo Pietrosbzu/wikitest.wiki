@@ -12,4 +12,5 @@ Diese ist ein Wiki welches ich für denn Auftrag GitHub Advanced erstellt haben.
 </html>
 
 ![image](https://github.com/user-attachments/assets/05ead205-24fa-469e-a5e9-779efc590ccc)
+
 Mein Gistbild
